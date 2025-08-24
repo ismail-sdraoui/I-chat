@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493247942374",
+    "project_id": "chatting-app-1f413",
+    "storage_bucket": "chatting-app-1f413.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493247942374:android:8b822e353709c31eb5b527",
+        "android_client_info": {
+          "package_name": "com.example.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFFL2-lgNyFv3wyHsrNI1Wo5B9Rg09bD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
